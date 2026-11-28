@@ -3,6 +3,9 @@
 All notable changes to Dark Souls 2 Ultimate Cheat Engine Table (frullo edition).
 Download: https://www.nexusmods.com/darksouls2/mods/1830
 
+## 2.3.1
+- Fix: on some PCs ItemGib still said "The game data 'ItemParam' was not found": the table now finds the right game data by itself
+
 ## 2.3
 - Character Editor: attributes now count right away (attack, weapon requirements, HP, stamina...): before, the game used the old values until the area was loaded again
 - Fix: Character Editor, Apply Weapon / Apply Armor gave an error ("attempt to index a nil value") until you picked a slot in the menu: now the first slot is used
