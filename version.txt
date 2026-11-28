@@ -1,6 +1,3 @@
-2.3.0
+2.3.1
 https://www.nexusmods.com/darksouls2/mods/1830
-Character Editor: attributes count right away (attack, weapon requirements, HP, stamina...)
-Bonfire Warp: search by area name too (for example "Iron Keep")
-Character Editor: no more error on Apply Weapon / Apply Armor right after opening it
-ItemGib: "game data not found" fixed when the table is enabled before loading the character
+Fix: ItemGib "The game data 'ItemParam' was not found" on some PCs: the table now finds the right game data by itself
