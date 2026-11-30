@@ -3,6 +3,16 @@
 All notable changes to Dark Souls 2 Ultimate Cheat Engine Table (frullo edition).
 Download: https://www.nexusmods.com/darksouls2/mods/1830
 
+## 2.4
+- HOME: rounded buttons on every page (MAIN FEATURES, CHEATS, STATS, BACKUP, SETTINGS, CREDITS)
+- HOME: Player Speed and Game Speed have a small button with the speed: click it to pick one (x1 = off)
+- HOME: New Game+ Cycle and Bonfire Intensity are now in MAIN FEATURES, with a small button to pick the value
+- Fix: "&" in the section titles was shown as an underlined letter ("Items _Souls")
+- Fix: the Character Editor was grey instead of black with Cheat Engine 7.7
+- Fix: Bonfire Intensity showed "?" in many areas: it now uses the bonfire you last rested at
+- Fix: ItemGib "The game data was not found" on some PCs: the table now searches all the game memory for the game data
+- Fix: Character Editor, the level set with Apply Weapon / Apply Armor went back to the old one after restarting the game: it is now saved
+
 ## 2.3.1
 - Fix: on some PCs ItemGib still said "The game data 'ItemParam' was not found": the table now finds the right game data by itself
 
