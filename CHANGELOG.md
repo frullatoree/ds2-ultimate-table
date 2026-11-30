@@ -3,6 +3,9 @@
 All notable changes to Dark Souls 2 Ultimate Cheat Engine Table (frullo edition).
 Download: https://www.nexusmods.com/darksouls2/mods/1830
 
+## 2.4.1
+- Fix: ItemGib "The game data 'ItemParam' was not found" with mods that load the game data as loose files (loose params): the table now finds it there too
+
 ## 2.4
 - HOME: rounded buttons on every page (MAIN FEATURES, CHEATS, STATS, BACKUP, SETTINGS, CREDITS)
 - HOME: Player Speed and Game Speed have a small button with the speed: click it to pick one (x1 = off)
