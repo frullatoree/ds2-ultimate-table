@@ -1,10 +1,10 @@
 2.4.0
 https://www.nexusmods.com/darksouls2/mods/1830
+Fix: ItemGib "The game data was not found" on some PCs, the game data is now searched in all the memory
+Fix: Character Editor, weapon and armor levels went back after restarting the game, now they are saved
+Fix: Bonfire Intensity showed "?" in many areas, it now uses the bonfire you last rested at
+Fix: the Character Editor was grey instead of black with Cheat Engine 7.7
+Fix: "&" in the section titles was shown as an underlined letter
 HOME: rounded buttons on every page
 HOME: Player Speed and Game Speed have a small button with the speed, click it to pick one
 HOME: New Game+ Cycle and Bonfire Intensity are now in MAIN FEATURES, pick the value with a click
-Fix: "&" in the section titles was shown as an underlined letter
-Fix: the Character Editor was grey instead of black with Cheat Engine 7.7
-Fix: Bonfire Intensity showed "?" in many areas, it now uses the bonfire you last rested at
-Fix: ItemGib "The game data was not found" on some PCs, the game data is now searched in all the memory
-Fix: Character Editor, weapon and armor levels went back after restarting the game, now they are saved
