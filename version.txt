@@ -1,7 +1,6 @@
 3.0.0
 https://www.nexusmods.com/darksouls2/mods/1830
-New cheats: Souls Multiplier, Damage Dealt / Taken Multiplier, One-Hit Kill, God Mode
-More new cheats: Unlimited Lock-On Range, Full Restore, Free Level Up, No Stat Requirements
+New cheats: God Mode, One-Hit Kill, Souls / Damage Multipliers, Unlimited Lock-On Range, Full Restore, Free Level Up
 New NPC Menus window: blacksmiths, vendors, level up, respec, NPC status
 ItemGib: new Inventory mode (change quantity, level and infusion, remove items)
 BACKUP right in the page, with automatic backups as often as you choose
