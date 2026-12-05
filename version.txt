@@ -1,3 +1,13 @@
-2.4.1
+3.0.0
 https://www.nexusmods.com/darksouls2/mods/1830
-Fix: ItemGib "The game data 'ItemParam' was not found" with mods that load the game data as loose files
+New cheats: Souls Multiplier, Damage Dealt / Taken Multiplier, One-Hit Kill, God Mode
+More new cheats: Unlimited Lock-On Range, Full Restore, Free Level Up, No Stat Requirements
+New NPC Menus window: blacksmiths, vendors, level up, respec, NPC status
+ItemGib: new Inventory mode (change quantity, level and infusion, remove items)
+BACKUP right in the page, with automatic backups as often as you choose
+HOME redesigned and reorganized, with an animated bonfire
+New look for HOME and every window: rounded buttons, new tick boxes, colours that change softly
+CHEATS in 7 groups, with a "Turn off all cheats" button
+STATS in sections: character, attributes, progress, equipment, resistances, this session
+Change your hotkeys right in SETTINGS
+Fix: Add Souls and the Soul Memory WARNING were grey with Cheat Engine 7.7

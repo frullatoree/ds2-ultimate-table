@@ -3,6 +3,21 @@
 All notable changes to Dark Souls 2 Ultimate Cheat Engine Table (frullo edition).
 Download: https://www.nexusmods.com/darksouls2/mods/1830
 
+## 3.0
+- New cheats: Souls Multiplier (x2 / x5 / x10, more souls from enemies and soul items, also with Seamless Co-op), Damage Dealt Multiplier (x2 / x5 / x10), Damage Taken Multiplier (x0.25 / x0.5 / x2), One-Hit Kill, Unlimited Lock-On Range, God Mode (no damage), Full Restore (HP, Estus and spells back to full anywhere), Estus Heals Fully, Free Level Up (no souls), No Stat Requirements (weapons and shields), Turn Off All Cheats
+- New window NPC Menus: every blacksmith and vendor, level up, respec, rename, rest at Majula with one click, and NPC status (see who is hostile or dead, pardon hostile NPCs), with a search box
+- ItemGib: new Inventory mode (see only what you have, change quantity, level and infusion, remove items, Undo); new look, kits shown only when "Kits" is ticked
+- BACKUP: everything in the page (no Backup Manager window), ticks for normal and Seamless Co-op saves, only the saves in your account folder, simple names (your save + the date + .bak), automatic backups (ending in -auto) when the table is enabled and then as often as you choose (5 minutes to 2 hours, 30 minutes by default; the last 10 are kept, tick to turn them off)
+- HOME redesigned and reorganized: animated bonfire on the HOME page, MAIN FEATURES ordered like the table with smaller buttons (untick "Compact" for the descriptions), the Matrix symbol is now in CREDITS
+- New look for HOME and every window: rounded buttons, new tick boxes, buttons change colour softly when you point at them, EN / IT in light violet
+- CHEATS: in 7 groups (Protection, Resources, Combat, Rewards & Progress, Equipment, Movement, Enemies), smaller buttons, the key next to the name, new "Turn off all cheats" button
+- STATS in sections: character (class, HP, stamina, equip load), attributes, progress (covenant rank), equipment (weapons with level and infusion, armor, rings, Estus), resistances, this session (time, souls gained, deaths)
+- SETTINGS: change your hotkeys right in the page (no Keybinds window)
+- Item Discovery Boost moved to Cheats > Rewards & Progress; it, the Souls Multiplier and the damage multipliers have a small button in HOME to pick the value
+- Character Editor: buttons rearranged in groups
+- In Italian (IT) the features and cheats in HOME have Italian names
+- Fix: the Add Souls window and the Soul Memory WARNING window were grey instead of black with Cheat Engine 7.7
+
 ## 2.4.1
 - Fix: ItemGib "The game data 'ItemParam' was not found" with mods that load the game data as loose files (loose params): the table now finds it there too
 
