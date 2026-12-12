@@ -6,7 +6,7 @@
 A Cheat Engine table for **Dark Souls II: Scholar of the First Sin**
 that puts everything at hand, in one place, easy to use for anyone.
 
-[![Version](https://img.shields.io/badge/version-3.0-B388FF?style=for-the-badge)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-3.1-B388FF?style=for-the-badge)](CHANGELOG.md)
 [![Game](https://img.shields.io/badge/DS2%20SotFS-1.03%20Steam-FF69B4?style=for-the-badge)](https://store.steampowered.com/app/335300/)
 [![Cheat Engine](https://img.shields.io/badge/Cheat%20Engine-7.4%2B-8AD8FF?style=for-the-badge)](https://www.cheatengine.org/)
 [![Languages](https://img.shields.io/badge/EN%20%2F%20IT-FFE08A?style=for-the-badge)](#-features)
@@ -17,7 +17,12 @@ that puts everything at hand, in one place, easy to use for anyone.
 
 ---
 
-## 🌸 What's new in 3.0
+## 🌸 What's new in 3.1
+
+- **Permanent Buffs**: buffs from items and spells (Brightbug, Pine Resins, Magic Weapon…) never run out while it is on, the light on your weapon too
+- **Fix**: "Could not read your inventory" on some PCs (Repair All Gear, Character Editor, ItemGib Inventory)
+
+### 3.0
 
 - **New cheats**: Souls Multiplier, Damage Dealt / Taken Multiplier, One-Hit Kill, God Mode, Unlimited Lock-On Range, Full Restore, Estus Heals Fully, Free Level Up, No Stat Requirements, Turn Off All Cheats
 - **NPC Menus** window: every blacksmith and vendor in one click, plus NPC status (pardon hostile NPCs)
@@ -45,7 +50,7 @@ One window with everything: **MAIN FEATURES**, **CHEATS**, **STATS**, **BACKUP**
 | 🛒 **NPC Menus** | Blacksmiths, vendors, level up, respec, rename, rest at Majula, NPC status |
 
 ### ⚔️ Cheats
-In 7 groups: **Protection** (God Mode, Unlimited iFrames, Damage Taken Multiplier…), **Resources** (unlimited stamina, magic, Estus, Full Restore…), **Combat** (One-Hit Kill, Damage Dealt Multiplier, Unlimited Lock-On Range…), **Rewards & Progress** (Souls Multiplier, Item Discovery Boost, Free Level Up…), **Equipment**, **Movement** (Noclip, Game Speed, Player Speed…) and **Enemies**.
+In 7 groups: **Protection** (God Mode, Unlimited iFrames, Damage Taken Multiplier…), **Resources** (unlimited stamina, magic, Estus, Full Restore, Permanent Buffs…), **Combat** (One-Hit Kill, Damage Dealt Multiplier, Unlimited Lock-On Range…), **Rewards & Progress** (Souls Multiplier, Item Discovery Boost, Free Level Up…), **Equipment**, **Movement** (Noclip, Game Speed, Player Speed…) and **Enemies**.
 
 ### 💾 And more
 - **Backups** of normal (`.sl2`) and Seamless Co-op (`.co2`) saves, restore without losing the current one, automatic backups
