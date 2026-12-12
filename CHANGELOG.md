@@ -3,6 +3,10 @@
 All notable changes to Dark Souls 2 Ultimate Cheat Engine Table (frullo edition).
 Download: https://www.nexusmods.com/darksouls2/mods/1830
 
+## 3.1
+- New cheat: Permanent Buffs (Cheats > Resources): buffs from items and spells (Brightbug, Pine Resins, Magic Weapon...) never run out while it is on, the light on your weapon too
+- Fix: on some PCs Repair All Gear, the Character Editor (weapon, armor, Estus), ItemGib Inventory and STATS could not read the inventory ("Could not read your inventory"): the table now finds it by itself
+
 ## 3.0
 - New cheats: Souls Multiplier (x2 / x5 / x10, more souls from enemies and soul items, also with Seamless Co-op), Damage Dealt Multiplier (x2 / x5 / x10), Damage Taken Multiplier (x0.25 / x0.5 / x2), One-Hit Kill, Unlimited Lock-On Range, God Mode (no damage), Full Restore (HP, Estus and spells back to full anywhere), Estus Heals Fully, Free Level Up (no souls), No Stat Requirements (weapons and shields), Turn Off All Cheats
 - New window NPC Menus: every blacksmith and vendor, level up, respec, rename, rest at Majula with one click, and NPC status (see who is hostile or dead, pardon hostile NPCs), with a search box

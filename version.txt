@@ -1,12 +1,4 @@
-3.0.0
+3.1.0
 https://www.nexusmods.com/darksouls2/mods/1830
-New cheats: God Mode, One-Hit Kill, Souls / Damage Multipliers, Unlimited Lock-On Range, Full Restore, Free Level Up
-New NPC Menus window: blacksmiths, vendors, level up, respec, NPC status
-ItemGib: new Inventory mode (change quantity, level and infusion, remove items)
-BACKUP right in the page, with automatic backups as often as you choose
-HOME redesigned and reorganized, with an animated bonfire
-New look for HOME and every window: rounded buttons, new tick boxes, colours that change softly
-CHEATS in 7 groups, with a "Turn off all cheats" button
-STATS in sections: character, attributes, progress, equipment, resistances, this session
-Change your hotkeys right in SETTINGS
-Fix: Add Souls and the Soul Memory WARNING were grey with Cheat Engine 7.7
+New cheat: Permanent Buffs, buffs from items and spells (Brightbug, resins, Magic Weapon...) never run out
+Fix: "Could not read your inventory" on some PCs (Repair All Gear, Character Editor, ItemGib Inventory)
